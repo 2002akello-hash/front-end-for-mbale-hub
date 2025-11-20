@@ -21,7 +21,7 @@ const Dashboard = () => {
 
   const fetchMyProjects = async () => {
     const token = localStorage.getItem('token');
-    const res = await axios.get('http://localhost:5000/api/projects/my', { headers: { Authorization: `Bearer ${token}` } });
+    const res = await axios.get('https://akello-mbale-innovators-hub-back-end.onrender.com/api/projects/my', { headers: { Authorization: `Bearer ${token}` } });
     setProjects(res.data);
   };
 

@@ -10,13 +10,13 @@ const SupervisorDashboard = () => {
 
   const fetchPendingProjects = async () => {
     const token = localStorage.getItem('token');
-    const res = await axios.get('http://localhost:5000/api/projects/pending', { headers: { Authorization: `Bearer ${token}` } });
+    const res = await axios.get('https://akello-mbale-innovators-hub-back-end.onrender.com/api/projects/pending', { headers: { Authorization: `Bearer ${token}` } });
     setProjects(res.data);
   };
 
   const handleStatusChange = async (id, status) => {
     const token = localStorage.getItem('token');
-    await axios.put(`http://localhost:5000/api/projects/${id}/status`, { status }, { headers: { Authorization: `Bearer ${token}` } });
+    await axios.put(`https://akello-mbale-innovators-hub-back-end.onrender.com/api/projects/${id}/status`, { status }, { headers: { Authorization: `Bearer ${token}` } });
     fetchPendingProjects();
   };
 

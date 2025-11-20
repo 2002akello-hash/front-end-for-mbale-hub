@@ -7,7 +7,7 @@ const Gallery = () => {
   const [filters, setFilters] = useState({});
 
   const fetchProjects = useCallback(async () => {
-    const res = await axios.get('http://localhost:5000/api/projects', { params: filters });
+    const res = await axios.get('https://akello-mbale-innovators-hub-back-end.onrender.com/api/projects', { params: filters });
     setProjects(res.data);
   }, [filters]);
 

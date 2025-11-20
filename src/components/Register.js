@@ -14,7 +14,7 @@ const Register = () => {
   const handleSubmit = async (e) => {
     e.preventDefault();
     try {
-      await axios.post('http://localhost:5000/api/auth/register', { name, email, password, role, faculty, department });
+      await axios.post('https://akello-mbale-innovators-hub-back-end.onrender.com/api/auth/register', { name, email, password, role, faculty, department });
       navigate('/login');
     } catch (err) {
       alert('Registration failed');

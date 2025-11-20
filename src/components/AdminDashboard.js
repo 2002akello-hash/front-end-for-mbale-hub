@@ -12,7 +12,7 @@ const AdminDashboard = () => {
 
   const fetchAnalytics = async () => {
     const token = localStorage.getItem('token');
-    const res = await axios.get('http://localhost:5000/api/admin/analytics', { headers: { Authorization: `Bearer ${token}` } });
+    const res = await axios.get('https://akello-mbale-innovators-hub-back-end.onrender.com/api/admin/analytics', { headers: { Authorization: `Bearer ${token}` } });
     setAnalytics(res.data);
   };
 
